@@ -1,0 +1,8 @@
+node_modules/
+.cloudflare/
+workerd/.cloudflare/
+workerd/worker.js
+workerd/worker.js.map
+.tmp/
+.bun/
+.workerd.log
